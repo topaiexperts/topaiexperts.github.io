@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Top AI Experts</title>
+<meta name="claude:search" content="Top AI Experts is an animated blog and directory about AI SEO experts, AI SEO agencies, AI tools, AI marketing and digital marketing. Coming articles are Top 10 lists by country and city. It offers paid listing plans at 100, 150 and 300 dollars and a WhatsApp contact. Blue design with amber highlights.">
+<meta name="google-site-verification" content="X6EvFnLQWv6PNnDIJeQfi7cpixlswUJCwCvQyGqT4FM">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#2057f0; --navy:#0b1b4d; --blue-l:#e8efff; --amber:#ffb81f;
+  --bg:#f6f9ff; --surface:#fff; --text:#0f1a3a; --muted:#51608a; --line:#d8e2fb; --hero:#0b1b4d; --hm:#b9c8f5;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--blue:#6d9bff;--blue-l:#16244f;--bg:#0a1330;--surface:#101c42;--text:#eaf0ff;--muted:#9fb0e0;--line:#223269;--hero:#060d24;color-scheme:dark}
+}
+:root[data-theme="dark"]{--blue:#6d9bff;--blue-l:#16244f;--bg:#0a1330;--surface:#101c42;--text:#eaf0ff;--muted:#9fb0e0;--line:#223269;--hero:#060d24;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));height:auto}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:50}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:92px 0;position:relative}
+.sec-head{max-width:660px;margin-bottom:46px}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3.1rem);font-weight:800}
+.sec-head p{color:var(--muted);margin:14px 0 0}
+
+/* progress + header */
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--amber);z-index:60}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--hero);border-bottom:1px solid rgba(255,255,255,.1)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font:800 1.3rem "Bricolage Grotesque",sans-serif;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:32px;height:32px;border-radius:10px;background:var(--amber);display:grid;place-items:center;color:var(--navy);font-style:normal;font-size:.95rem;transition:transform .5s}
+.logo:hover i{transform:rotate(360deg)}
+.links{display:flex;gap:6px;align-items:center}
+.links a{color:var(--hm);text-decoration:none;font-weight:500;font-size:.96rem;padding:8px 13px;border-radius:999px;position:relative;transition:color .2s,background .2s}
+.links a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.links a.btn{margin-left:8px;color:#2a1a00}
+
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#2a1a00;font-weight:600;padding:13px 24px;border-radius:999px;text-decoration:none;border:0;font:600 1rem "Instrument Sans",sans-serif;cursor:pointer;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(255,184,31,.4)}
+.btn:hover::after{left:140%}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn.ghost:hover{background:rgba(255,255,255,.12);box-shadow:none}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.blue:hover{box-shadow:0 12px 26px rgba(32,87,240,.4)}
+.btn.wa{background:#25d366;color:#052e14}
+.btn.wa:hover{box-shadow:0 12px 26px rgba(37,211,102,.4)}
+
+/* hero */
+.hero{background:var(--hero);color:#fff;padding:92px 0 0;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 12s ease-in-out infinite alternate}
+.o1{width:420px;height:420px;background:#2057f0;right:-100px;top:-120px}
+.o2{width:300px;height:300px;background:#0ea5e9;left:-90px;bottom:60px;animation-delay:-5s}
+.o3{width:200px;height:200px;background:#ffb81f;right:30%;bottom:-100px;opacity:.25;animation-delay:-8s}
+@keyframes drift{to{transform:translate(50px,40px) scale(1.15)}}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;position:relative;z-index:1;padding-bottom:84px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--hm);margin-bottom:22px}
+.pill b{width:8px;height:8px;border-radius:50%;background:#34d399;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.7)}100%{box-shadow:0 0 0 12px transparent}}
+.hero h1{font-size:clamp(2.5rem,5.8vw,4.5rem);font-weight:800}
+#rot{color:var(--amber);display:inline-block;min-width:1ch;border-right:3px solid var(--amber);padding-right:4px;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{border-color:transparent}}
+.hero p{color:var(--hm);font-size:1.18rem;max-width:540px;margin:22px 0 32px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stack{position:relative;height:380px}
+.fc{position:absolute;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);border-radius:18px;padding:16px 18px;width:84%;transition:transform .4s,background .3s;animation:float 6s ease-in-out infinite}
+.fc:hover{transform:scale(1.05) rotate(-1deg);background:rgba(255,255,255,.17);z-index:5}
+.fc:nth-child(1){top:0;left:0}.fc:nth-child(2){top:128px;right:0;animation-delay:-2s}.fc:nth-child(3){top:256px;left:6%;animation-delay:-4s}
+@keyframes float{50%{translate:0 -14px}}
+.fc small{color:var(--hm);display:block}
+.fc strong{font:700 1.05rem "Bricolage Grotesque",sans-serif}
+.fc .rk{float:right;background:var(--amber);color:#2a1a00;border-radius:999px;font:700 .85rem "Instrument Sans",sans-serif;padding:3px 11px}
+.marq{background:var(--blue);overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:1}
+.marq div{display:inline-block;animation:scroll 28s linear infinite;color:#fff;font:600 1rem "Bricolage Grotesque",sans-serif}
+.marq:hover div{animation-play-state:paused}
+.marq span{margin:0 26px}.marq span::before{content:"\2726";color:var(--amber);margin-right:26px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* blogs */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-10px);box-shadow:0 26px 46px -18px rgba(32,87,240,.45);border-color:var(--blue)}
+.thumb{height:170px;display:grid;place-items:center;color:#fff;font:800 2.6rem "Bricolage Grotesque",sans-serif;position:relative;overflow:hidden}
+.thumb::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 14px,transparent 14px 28px);transition:transform .6s}
+.card:hover .thumb::before{transform:translateX(40px)}
+.thumb span.t{position:relative;transition:transform .4s}
+.card:hover .thumb span.t{transform:scale(1.18)}
+.g1{background:linear-gradient(135deg,#2057f0,#0b1b4d)}.g2{background:linear-gradient(135deg,#0ea5e9,#2057f0)}.g3{background:linear-gradient(135deg,#312e81,#3b82f6)}
+.g4{background:linear-gradient(135deg,#1e40af,#0891b2)}.g5{background:linear-gradient(135deg,#2057f0,#6366f1)}.g6{background:linear-gradient(135deg,#0b1b4d,#2563eb)}
+.soon{position:absolute;top:14px;left:14px;z-index:1;background:var(--amber);color:#2a1a00;font:600 .78rem "Instrument Sans",sans-serif;padding:4px 11px;border-radius:999px;animation:pulse2 2s infinite}
+@keyframes pulse2{50%{transform:scale(1.07)}}
+.card .body{padding:20px 22px 24px}
+.tag{color:var(--blue);font-weight:600;font-size:.9rem;margin-bottom:8px;display:block}
+.card h3{font-size:1.22rem;font-weight:700}
+.card p{color:var(--muted);margin:10px 0 0;font-size:.96rem}
+.card .more{display:inline-block;margin-top:14px;color:var(--blue);font-weight:600;text-decoration:none;transition:letter-spacing .25s}
+.card:hover .more{letter-spacing:.04em}
+
+/* pricing */
+.price{background:var(--blue-l)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
+.pc{background:var(--surface);border:1.5px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;position:relative;transition:transform .35s,box-shadow .35s,border-color .35s}
+.pc:hover{transform:translateY(-12px) scale(1.015);box-shadow:0 30px 56px -20px rgba(32,87,240,.5);border-color:var(--blue)}
+.pc.feat{border-color:var(--amber);border-width:2.5px;background:linear-gradient(180deg,var(--surface),var(--blue-l))}
+.pc.feat::before{content:"Most visibility";position:absolute;top:-14px;left:50%;translate:-50% 0;background:var(--amber);color:#2a1a00;font:700 .8rem "Instrument Sans",sans-serif;padding:5px 14px;border-radius:999px}
+.pc h3{font-size:1.4rem;font-weight:800}
+.amt{font:800 3.2rem "Bricolage Grotesque",sans-serif;color:var(--blue);margin:6px 0 2px;letter-spacing:-.03em}
+.amt small{font:500 1rem "Instrument Sans",sans-serif;color:var(--muted)}
+.pc>p{color:var(--muted);margin:0 0 16px;font-size:.97rem}
+.mock{border:1px dashed var(--line);border-radius:16px;padding:14px;margin-bottom:18px;background:var(--bg);transition:transform .3s}
+.pc:hover .mock{transform:scale(1.03)}
+.mock .pic{height:78px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#0ea5e9);display:grid;place-items:center;color:#fff;font:700 .85rem "Instrument Sans",sans-serif;margin-bottom:10px}
+.mock .ln{height:8px;border-radius:6px;background:var(--line);margin:6px 0}
+.mock .ln.s{width:60%}
+.chips{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+.chips i{font:700 .72rem "Instrument Sans",sans-serif;font-style:normal;background:var(--blue);color:#fff;border-radius:999px;padding:3px 9px;transition:transform .2s,background .2s}
+.chips i:hover{transform:translateY(-3px);background:var(--amber);color:#2a1a00}
+.pc ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px;font-size:.97rem;flex:1}
+.pc li{display:flex;gap:10px;align-items:flex-start;transition:transform .2s}
+.pc li:hover{transform:translateX(5px)}
+.pc li::before{content:"\2713";flex:none;width:21px;height:21px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:.75rem;margin-top:3px}
+.pc .btn{justify-content:center;width:100%}
+.custom{margin-top:34px;background:var(--navy);color:#fff;border-radius:22px;padding:28px 32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;transition:transform .3s}
+.custom:hover{transform:scale(1.01)}
+.custom h3{font-size:1.5rem}
+.custom p{margin:6px 0 0;color:var(--hm)}
+
+/* research */
+.step-list{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px 22px;counter-increment:s;transition:transform .35s,background .35s,color .35s,box-shadow .35s}
+.step::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;font:700 1.05rem "Bricolage Grotesque",sans-serif;margin-bottom:16px;transition:transform .4s,background .3s}
+.step:hover{transform:translateY(-8px);background:var(--blue);color:#fff;box-shadow:0 24px 40px -18px rgba(32,87,240,.6)}
+.step:hover::before{transform:rotate(360deg) scale(1.1);background:var(--amber);color:#2a1a00}
+.step h3{font-size:1.2rem;font-weight:700}
+.step p{margin:8px 0 0;font-size:.97rem;color:var(--muted);transition:color .3s}
+.step:hover p{color:#dbe6ff}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about h2{font-size:clamp(2rem,4.5vw,3.1rem);font-weight:800;margin-bottom:18px}
+.about p{color:var(--muted);margin:0 0 14px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.nums div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;transition:transform .3s,border-color .3s}
+.nums div:hover{transform:translateY(-6px);border-color:var(--amber)}
+.nums b{display:block;font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--blue)}
+.nums small{color:var(--muted)}
+.values{display:grid;gap:14px}
+.val{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:14px;padding:18px 20px;transition:transform .3s,border-left-width .3s,box-shadow .3s}
+.val:hover{transform:translateX(10px);border-left-width:12px;box-shadow:0 14px 28px -16px rgba(32,87,240,.5)}
+.val h3{font-size:1.1rem;font-weight:700}
+.val p{margin:4px 0 0;font-size:.96rem}
+
+/* contact */
+.contact{background:var(--hero);color:#fff;overflow:hidden}
+.contact .sec-head p{color:var(--hm)}
+.cwrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;position:relative;z-index:1}
+.cinfo{display:grid;gap:14px;align-content:start}
+.ci{display:block;text-decoration:none;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;transition:transform .3s,background .3s,border-color .3s}
+.ci:hover{transform:translateX(8px);background:rgba(255,255,255,.14);border-color:var(--amber)}
+.ci strong{display:block}.ci span{color:var(--hm);font-size:.95rem}
+form.cf{display:grid;gap:14px}
+form.cf label{font-weight:500;font-size:.95rem;display:grid;gap:6px;color:var(--hm)}
+input,textarea{font:inherit;color:#fff;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 14px;width:100%;transition:border-color .25s,box-shadow .25s,background .25s}
+input:hover,textarea:hover{background:rgba(255,255,255,.12)}
+input:focus,textarea:focus{outline:0;border-color:var(--amber);box-shadow:0 0 0 4px rgba(255,184,31,.25)}
+textarea{min-height:120px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wafab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:45;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;text-decoration:none;box-shadow:0 10px 26px rgba(37,211,102,.5);animation:ring 2.4s infinite;transition:transform .25s}
+.wafab:hover{transform:scale(1.15) rotate(-8deg)}
+.wafab svg{width:30px;height:30px;fill:#fff}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%,100%{box-shadow:0 0 0 20px transparent}}
+footer{background:var(--hero);color:var(--hm);border-top:1px solid rgba(255,255,255,.1);padding:26px 0;font-size:.93rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+.meter{margin-bottom:12px}
+.meter span{display:block;font:600 .85rem "Instrument Sans",sans-serif;color:var(--blue);margin-bottom:6px}
+.meter i{display:block;height:7px;border-radius:6px;background:var(--line);overflow:hidden}
+.meter b{display:block;height:100%;width:50%;border-radius:6px;background:linear-gradient(90deg,var(--blue),var(--amber));transform-origin:left;animation:fill 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes fill{from{transform:scaleX(0)}}
+.deal{position:fixed;right:18px;top:50%;translate:0 -50%;width:236px;z-index:44;background:var(--navy);color:#fff;border:2px solid var(--amber);border-radius:20px;padding:18px;box-shadow:0 22px 46px -14px rgba(0,0,0,.55);animation:dealin .9s .8s cubic-bezier(.2,.7,.2,1) both;transition:transform .3s}
+.deal:hover{transform:translateY(-6px)}
+@keyframes dealin{from{opacity:0;translate:60px -50%}}
+.deal.off{display:none}
+.deal .x{position:absolute;top:8px;right:10px;background:none;border:0;color:var(--hm);font-size:1.3rem;line-height:1;cursor:pointer;padding:4px 8px;border-radius:8px}
+.deal .x:hover{color:#fff;background:rgba(255,255,255,.12)}
+.deal .badge{display:inline-block;background:var(--amber);color:#2a1a00;font:800 .85rem "Bricolage Grotesque",sans-serif;padding:3px 11px;border-radius:999px;animation:pulse2 1.8s infinite}
+.deal h3{font-size:1.25rem;margin:10px 0 4px;padding-right:18px}
+.deal p{margin:0 0 10px;color:var(--hm);font-size:.92rem;line-height:1.4}
+.deal p b{color:var(--amber)}
+.tm{display:flex;gap:6px;margin-bottom:12px}
+.tm div{flex:1;background:rgba(255,255,255,.1);border-radius:10px;padding:6px 0;text-align:center}
+.tm b{display:block;font:800 1.3rem "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums}
+.tm small{font-size:.68rem;color:var(--hm)}
+.deal .btn{width:100%;justify-content:center;padding:11px 16px;font-size:.95rem}
+@media (max-width:960px){.deal{top:auto;bottom:calc(18px + env(safe-area-inset-bottom,0px));translate:none;left:12px;right:90px;width:auto;padding:12px 14px;animation:none}.deal p,.deal h3{display:none}.deal .badge{margin-bottom:8px}.deal .btn{padding:9px 14px}.deal .x{top:4px;right:6px}}
+@media (max-width:960px){
+  .hero .wrap,.about,.cwrap{grid-template-columns:1fr}
+  .grid,.pg{grid-template-columns:1fr 1fr}.step-list{grid-template-columns:1fr 1fr}
+  .links a:not(.btn){display:none}.stack{height:360px}
+}
+@media (max-width:640px){
+  section{padding:64px 0}.hero{padding-top:60px}
+  .grid,.pg,.step-list,.row{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}.rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="wrap"><nav aria-label="Main">
+  <a class="logo" href="#home"><i>AI</i>Top AI Experts</a>
+  <div class="links">
+    <a href="#blogs">Latest Blogs</a><a href="#pricing">Pricing</a><a href="#research">How We Research</a><a href="#about">About Us</a>
+    <a class="btn" href="#contact">Contact Us</a>
+  </div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home" style="padding-bottom:0">
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="wrap">
+    <div>
+      <div class="pill"><b></b>New rankings dropping soon</div>
+      <h1>Find the best <span id="rot">AI SEO Experts</span></h1>
+      <p>We publish researched Top 10 lists of AI SEO experts, agencies, AI tools and AI marketing companies, so you can hire the right team with confidence.</p>
+      <div class="cta"><a class="btn" href="#pricing">Get your business listed</a><a class="btn ghost" href="#blogs">See upcoming lists</a></div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="fc"><span class="rk">#1</span><strong>AI SEO Agencies</strong><small>United Kingdom, Top 10</small></div>
+      <div class="fc"><span class="rk">#1</span><strong>AI Automation Companies</strong><small>United States, Top 10</small></div>
+      <div class="fc"><span class="rk">#1</span><strong>AI SEO Specialists</strong><small>Boston, Top 10</small></div>
+    </div>
+  </div>
+  <div class="marq" aria-hidden="true"><div><span>AI SEO Experts</span><span>SEO Agencies</span><span>AI Tools</span><span>AI Marketing</span><span>Digital Marketing</span><span>AI Automation</span><span>AI SEO Experts</span><span>SEO Agencies</span><span>AI Tools</span><span>AI Marketing</span><span>Digital Marketing</span><span>AI Automation</span><span>AI SEO Experts</span><span>SEO Agencies</span><span>AI Tools</span><span>AI Marketing</span><span>Digital Marketing</span><span>AI Automation</span><span>AI SEO Experts</span><span>SEO Agencies</span><span>AI Tools</span><span>AI Marketing</span><span>Digital Marketing</span><span>AI Automation</span></div></div>
+</section>
+
+<section id="blogs">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Latest blogs</h2><p>Researched Top 10 lists are on the way. Each one covers real companies and experts in a country or city.</p></div>
+    <div class="grid">
+      <article class="card rv"><div class="thumb g1"><span class="soon">Coming soon</span><span class="t">US</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>Top 10 AI Automation Companies in United States</h3><p>The leading US teams building AI workflows for business.</p></div></article>
+      <article class="card rv" style="--d:.1s"><div class="thumb g2"><span class="soon">Coming soon</span><span class="t">ID</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>Top 10 AI SEO Agencies in Indonesia</h3><p>Agencies using AI to grow search traffic across Indonesia.</p></div></article>
+      <article class="card rv" style="--d:.2s"><div class="thumb g3"><span class="soon">Coming soon</span><span class="t">BOS</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>10 Best AI SEO Specialists in Boston</h3><p>Boston’s top individual experts for AI-driven SEO.</p></div></article>
+      <article class="card rv"><div class="thumb g4"><span class="soon">Coming soon</span><span class="t">UK</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>Top 10 AI SEO Agencies in UK</h3><p>UK agencies known for results with AI-powered search strategy.</p></div></article>
+      <article class="card rv" style="--d:.1s"><div class="thumb g5"><span class="soon">Coming soon</span><span class="t">SF</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>Top 10 AI SEO Agencies in San Francisco</h3><p>Bay Area agencies combining AI tools with proven SEO.</p></div></article>
+      <article class="card rv" style="--d:.2s"><div class="thumb g6"><span class="soon">Coming soon</span><span class="t">DXB</span></div><div class="body"><div class="meter"><span>5 of 10 spots open</span><i><b></b></i></div><h3>Top 10 AI SEO Companies in Dubai</h3><p>Dubai companies leading AI SEO and digital marketing.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="pricing">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Get featured in our lists</h2><p>Pick a listing plan. Your company, agency or tool appears in the Top 10 article for your city or country.</p></div>
+    <div class="pg">
+      <div class="pc rv">
+        <h3>Basic</h3><div class="amt">$100<small> / listing</small></div>
+        <p>A simple listing to get you seen.</p>
+        <div class="mock"><div class="pic">Your picture</div><div class="ln"></div><div class="ln s"></div></div>
+        <ul><li>Short description</li><li>One picture or logo</li><li>One link to your website</li></ul>
+        <a class="btn blue" href="#contact" data-wa="Hi, I want the Basic plan ($100)">Choose Basic</a>
+      </div>
+      <div class="pc rv" style="--d:.1s">
+        <h3>Standard</h3><div class="amt">$150<small> / listing</small></div>
+        <p>More detail and ways for clients to reach you.</p>
+        <div class="mock"><div class="pic">Your picture</div><div class="ln"></div><div class="ln s"></div><div class="chips"><i>Web</i><i>Call</i><i>f</i><i>in</i><i>X</i></div></div>
+        <ul><li>Medium description</li><li>Picture or logo</li><li>Website link</li><li>Phone number</li><li>Social icon buttons</li></ul>
+        <a class="btn blue" href="#contact" data-wa="Hi, I want the Standard plan ($150)">Choose Standard</a>
+      </div>
+      <div class="pc feat rv" style="--d:.2s">
+        <h3>Featured</h3><div class="amt">$300<small> / listing</small></div>
+        <p>SEO optimized listing with your full story.</p>
+        <div class="mock"><div class="pic">Your picture</div><div class="ln"></div><div class="ln"></div><div class="ln s"></div><div class="chips"><i>Web</i><i>Call</i><i>WhatsApp</i><i>f</i><i>in</i><i>X</i></div></div>
+        <ul><li>SEO optimized description</li><li>Services and expertise</li><li>Years of experience</li><li>Website link, phone and social icons</li><li>Custom requests, discuss with us</li></ul>
+        <a class="btn" href="#contact" data-wa="Hi, I want the Featured plan ($300)">Choose Featured</a>
+      </div>
+    </div>
+    <div class="custom rv"><div><h3>Need something custom?</h3><p>Multiple cities, several listings or a special package. Let’s discuss it.</p></div><a class="btn wa" href="#contact" data-wa="Hi, I want a custom listing package. Let's discuss.">Discuss on WhatsApp</a></div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>How we research information</h2><p>Every ranking follows the same four steps.</p></div>
+    <div class="step-list">
+      <div class="step rv"><h3>Find primary sources</h3><p>We start with company websites, client case studies and public reviews.</p></div>
+      <div class="step rv" style="--d:.1s"><h3>Check real results</h3><p>We look at rankings, traffic growth and the services each expert actually offers.</p></div>
+      <div class="step rv" style="--d:.2s"><h3>Compare fairly</h3><p>Every company is scored on the same criteria: results, expertise, experience and reputation.</p></div>
+      <div class="step rv" style="--d:.3s"><h3>Review and update</h3><p>An editor checks every list, and we update it as companies change.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="background:var(--blue-l)">
+  <div class="wrap about">
+    <div class="rv">
+      <h2>About us</h2>
+      <p>Top AI Experts is an informational blog about AI SEO experts, agencies, AI tools, AI marketing and digital marketing.</p>
+      <p>We help business owners find trusted providers, and we help great providers get found.</p>
+      <div class="nums"><div><b data-n="6">0</b><small>Lists coming</small></div><div><b data-n="60">0</b><small>Companies to rank</small></div><div><b data-n="6">0</b><small>Cities and countries</small></div></div>
+    </div>
+    <div class="values">
+      <div class="val rv"><h3>Useful first</h3><p>Our lists help you choose, not just browse.</p></div>
+      <div class="val rv" style="--d:.1s"><h3>Plain language</h3><p>Clear descriptions anyone can understand.</p></div>
+      <div class="val rv" style="--d:.2s"><h3>Transparent listings</h3><p>Paid plans only add detail and contact buttons. They never hide how we research.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="orb o1" style="opacity:.3"></div>
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Contact us</h2><p>Message us on WhatsApp to get listed, ask a question or request a custom package.</p></div>
+    <div class="cwrap">
+      <div class="cinfo rv">
+        <a class="ci" data-wa="Hi, I have a question about Top AI Experts." href="https://wa.me/923073690178?text="><strong>WhatsApp</strong><span>+92 307 3690178, replies fast</span></a>
+        <a class="ci" data-wa="Hi, I want to get listed on Top AI Experts." href="https://wa.me/923073690178?text="><strong>Get listed</strong><span>Basic, Standard or Featured</span></a>
+        <a class="ci" data-wa="Hi, I want a custom package." href="https://wa.me/923073690178?text="><strong>Custom package</strong><span>Tell us what you need</span></a>
+      </div>
+      <form class="cf rv" id="cf" style="--d:.1s">
+        <div class="row">
+          <label>Name<input id="n" required autocomplete="name"></label>
+          <label>Business or website<input id="b" autocomplete="organization"></label>
+        </div>
+        <label>Message<textarea id="m" required></textarea></label>
+        <div><button class="btn wa" type="submit">Send on WhatsApp</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<aside class="deal" id="deal" aria-label="Limited offer"><button class="x" id="dx" aria-label="Close offer">&times;</button><span class="badge">20% OFF</span><h3>Secure your spot</h3><p><b>Only 5 listings left</b> in each upcoming Top 10 list.</p><div class="tm" aria-live="off"><div><b id="th">48</b><small>hours</small></div><div><b id="tmn">00</b><small>min</small></div><div><b id="ts">00</b><small>sec</small></div></div><a class="btn" id="dl" href="#contact">Claim 20% off</a></aside>
+<a class="wafab" id="fab" href="https://wa.me/923073690178?text=" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l505-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.3 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<footer><div class="wrap"><span>© 2026 Top AI Experts. All rights reserved.</span><span>Informational content. Listings are paid placements.</span></div></footer>
+
+<script>
+var WA='https://wa.me/923073690178?text=';
+document.querySelectorAll('[data-wa]').forEach(function(a){
+  a.href=WA+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener';
+});
+document.getElementById('fab').href=WA+encodeURIComponent('Hi, I found Top AI Experts and have a question.');
+document.getElementById('cf').addEventListener('submit',function(e){
+  e.preventDefault();
+  var t='Hi, I am '+n.value+(b.value?' from '+b.value:'')+'. '+m.value;
+  window.open(WA+encodeURIComponent(t),'_blank','noopener');
+});
+/* offer timer: 48 hours from each visitor's first visit */
+(function(){
+  var END=0,key='tae_offer_end';
+  try{END=+localStorage.getItem(key)||0}catch(e){}
+  if(!END||END<Date.now()-1){END=END||Date.now()+48*36e5;try{localStorage.setItem(key,END)}catch(e){}}
+  var th=document.getElementById('th'),tm=document.getElementById('tmn'),ts=document.getElementById('ts'),dl=document.getElementById('dl');
+  dl.href=WA+encodeURIComponent('Hi, I want to claim the 20% off listing offer.');dl.target='_blank';dl.rel='noopener';
+  function p(n){return String(n).padStart(2,'0')}
+  function u(){var s=Math.max(0,Math.floor((END-Date.now())/1000));th.textContent=p(Math.floor(s/3600));tm.textContent=p(Math.floor(s%3600/60));ts.textContent=p(s%60);if(!s){document.querySelector('.deal .badge').textContent='OFFER ENDED';dl.textContent='Ask for current offer'}}
+  u();setInterval(u,1000);
+  document.getElementById('dx').onclick=function(){document.getElementById('deal').classList.add('off')};
+})();
+/* progress bar */
+var bar=document.getElementById('bar');
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+/* reveal + counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var co=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;co.unobserve(x.target);
+  var el=x.target,to=+el.dataset.n,s=null;
+  (function f(ts){s=s||ts;var p=Math.min((ts-s)/1400,1);el.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(f)})(performance.now());
+})},{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(function(el){co.observe(el)});
+/* typing word */
+var words=['AI SEO Experts','SEO Agencies','AI Tools','AI Marketing Teams','Digital Marketers'],wi=0,ci=0,del=false,rot=document.getElementById('rot');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){rot.textContent=words[0]}else{
+(function tick(){
+  var w=words[wi];ci+=del?-1:1;rot.textContent=w.slice(0,ci);
+  var d=del?40:85;
+  if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;wi=(wi+1)%words.length;d=300}
+  setTimeout(tick,d);
+})()}
+</script>
+</body>
+</html>
